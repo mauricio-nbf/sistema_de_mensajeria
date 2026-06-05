@@ -4,29 +4,35 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+body {
+  min-height: 100vh;
+}
+
 .gran_seccion{
 
     display: flex;
-    height: 100%;
-    border: darkblue;
+    /*height: 100%;*/
+    align-items: stretch;
+    
 }
 
 .contactos{
-    border-style: dashed;
-    min-width: 15%;
-    height: 100dvh;
+   /*border-style: groove;*/
+    min-width: 30%;
+    display: flex;
+    flex-direction: column;
 
 }
 
 .principal{
-    border-style: dashed;
-    width: 90%;
-    height: 100dvh;
+    /*border-style: groove;*/
+    width: 70%;
     display: flex;
-    flex-wrap: wrap;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    margin-bottom: 500px;
+    align-items:center;
+    justify-content:center;
+    background-color:rgb(241, 242, 242)
 }
 
 .principal img{
@@ -45,4 +51,69 @@
     font-size: 16px;
     line-height: 1.4; 
     margin-bottom: 4px;
+}
+
+
+.encabezado{
+    /*border-style: groove;*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.cuenta{
+    display: flex;
+    align-items: center;
+
+    }
+
+    
+.cuenta img{
+    padding: 10px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+.texto_cuenta{
+    padding: 10px;
+    font-size: 10px
+}
+
+.iconos{
+    padding: 15px;
+    }
+
+.boton_chat{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    /*border-style: groove;*/
+   
+}
+
+.boton_chat button{
+    padding: 15px;
+    background-color:rgb(200, 164, 233);
+    border: none;
+    color: white;
+    
+}
+
+.imagen_contacto img{
+    width: 50px;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.texto_contacto{
+    padding: 10px;
+}
+
+.contacto{
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    justify-content: center;
+    align-items: center;
 }
